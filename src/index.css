@@ -102,8 +102,8 @@ body {
 }
 
 .hero button:hover {
-    background-color: #4e2b71; /* Mov sou hover */
-    color: #ffffff; /* Tèks blan */
+    background-color: #4e2b71; 
+    color: #ffffff; 
     transform: translateY(-2px);
 }
 
